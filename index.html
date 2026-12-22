@@ -128,10 +128,10 @@
     .callout {
       margin-top: 24px;
       padding: 14px 20px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-left: 4px solid var(--spruce);
-      border-radius: 0 12px 12px 0;
+      background: var(--paper); /* same white as the page: no visible fill, keeps contour lines out */
+      border: 1.5px solid #D2601A; /* deep orange */
+      border-left: 4px solid #D2601A;
+      border-radius: 0;
       display: flex;
       gap: 16px;
       align-items: flex-start;
@@ -140,13 +140,13 @@
     .callout svg { flex: none; margin-top: 2px; }
     .callout p { margin: 0; }
     .callout .label {
-      display: block;
+      display: inline;
+      margin-right: 10px;
       font-family: var(--sans);
       font-size: 12px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--spruce);
-      margin-bottom: 2px;
     }
 
     /* ---------- Publications ---------- */
@@ -183,7 +183,7 @@
       justify-self: end;
       margin-top: 3px;
       padding: 1px 8px;
-      border: 3px solid #AFCAE3; /* pale blue of the back-row trees */
+      border: 1.5px solid #D2601A; /* deep orange, matches the Ph.D. box */
       border-radius: 0;
       background: var(--paper); /* same white as the page: reads as no fill, keeps contour lines out */
       color: var(--fir);
@@ -233,7 +233,8 @@
     /* ---------- Footer ---------- */
     .footer {
       margin-top: 0;
-      background: var(--sage);
+      background: var(--paper);
+      border-top: 1px solid #000000; /* black line, same thickness as the line under the header */
       color: var(--fir);
       font-family: var(--sans);
       font-size: 14px;
@@ -370,7 +371,7 @@
       <p>
         <span class="label">Ph.D. opportunity · Fall 2027</span>
         I am looking to recruit one Ph.D. student interested in research in
-        <strong>Theoretical Computer Science</strong>.
+        Theoretical Computer Science.
         Interested students are welcome to
         <a href="mailto:sourya-roy@uiowa.edu">contact me by email</a>.
       </p>

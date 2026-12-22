@@ -123,14 +123,6 @@
 
     .about-text { padding-top: 20px; }
     .about-text p { margin: 0; }
-    .affiliation {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid var(--line);
-      font-family: var(--sans);
-      font-size: 14px;
-      color: var(--muted);
-    }
 
     /* ---------- Ph.D. callout ---------- */
     .callout {
@@ -190,9 +182,10 @@
       align-self: start;
       justify-self: end;
       margin-top: 3px;
-      padding: 2px 10px;
-      border-radius: 999px;
-      background: var(--sage-soft);
+      padding: 1px 8px;
+      border: 3px solid #AFCAE3; /* pale blue of the back-row trees */
+      border-radius: 0;
+      background: var(--paper); /* same white as the page: reads as no fill, keeps contour lines out */
       color: var(--fir);
       font-family: var(--sans);
       font-size: 12px;
@@ -233,7 +226,7 @@
     .topo { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; opacity: 0.4; }
     .topo-area > main { position: relative; z-index: 1; }
     /* text halo: lines fade out where they meet letters */
-    .topo-area main p, .topo-area main .pub-title, .topo-area main .authors, .topo-area main .affiliation, .topo-area main .section-title {
+    .topo-area main p, .topo-area main .pub-title, .topo-area main .authors, .topo-area main .section-title {
       text-shadow: 0 0 3px #fff, 0 0 6px #fff, 0 0 10px #fff;
     }
 
@@ -369,11 +362,6 @@
           applications to coding theory, cryptography, and related areas. I am also interested in
           computer vision and have worked on several applied ML/computer vision projects.
         </p>
-        <div class="affiliation">
-          Assistant Professor &nbsp;&bull;&nbsp;
-          <a href="https://cs.uiowa.edu/">Department of Computer Science</a> &nbsp;&bull;&nbsp;
-          <a href="https://uiowa.edu/">University of Iowa</a>
-        </div>
       </div>
     </section>
 
